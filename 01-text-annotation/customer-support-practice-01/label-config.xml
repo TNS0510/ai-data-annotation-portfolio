@@ -1,0 +1,21 @@
+﻿<View>
+  <Header value="Customer Support Message"/>
+  <Text name="message" value="$text"/>
+
+  <Header value="1. Sentiment"/>
+  <Choices name="sentiment" toName="message" choice="single" showInLine="true">
+    <Choice value="Positive"/>
+    <Choice value="Negative"/>
+    <Choice value="Neutral"/>
+    <Choice value="Review required"/>
+  </Choices>
+
+  <Header value="2. Customer Intent"/>
+  <Choices name="intent" toName="message" choice="single" showInLine="true">
+    <Choice value="Account Access"/>
+    <Choice value="Loan Repayment"/>
+    <Choice value="Money Transfer"/>
+    <Choice value="Customer Support"/>
+    <Choice value="Other"/>
+  </Choices>
+</View>
