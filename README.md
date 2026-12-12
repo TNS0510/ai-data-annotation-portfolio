@@ -2,67 +2,83 @@
 
 Welcome to my AI Data Annotation and Evaluation portfolio.
 
-I created this portfolio to document my practical learning and progress in data annotation, AI response evaluation, and quality assurance.
+I hold a BSc in Computer Science and have completed an AI Data Annotation & Evaluation training programme at African Technology & Innovation Institutes (ATII).
 
-I have a BSc in Computer Science and recently completed an AI Data Annotation & Evaluation training programme at African Technology & Innovation Institutes (ATII). I am now building on that foundation through practical exercises using annotation tools and sample datasets.
+This portfolio documents my practical learning, self-directed annotation exercises, AI response evaluation practice, and quality assurance development.
 
-## What I'm Learning
+## Certificate
 
-My current focus is developing practical skills in:
+**AI Data Annotation & Evaluation – Certificate of Completion**
 
-- Text annotation and classification
-- Sentiment analysis and intent labelling
-- Image annotation and object bounding boxes
-- Audio transcription and annotation
-- AI-generated response evaluation
-- Quality assurance and annotation review
-- Dataset preparation, import, and export
+Awarding institution: African Technology & Innovation Institutes (ATII)
 
-## Projects
+[View Certificate](certificates/ATII-Certificate-of-Completion.jpg)
 
-### 01. Text Annotation
+## Portfolio Projects
+
+### 01. Text Annotation – Completed
 
 **Customer Support Text Annotation – Practice 01**
 
-My first practical project using Label Studio Community Edition. I annotated five fictional customer support messages using sentiment and customer intent labels.
+Self-directed Label Studio practice involving five fictional customer support messages. Exercises included customer intent classification and sentiment labelling.
 
 [View Project 01](01-text-annotation/customer-support-practice-01/)
 
-### 02. Image Annotation
+### 02. Image Annotation – Completed
 
-Planned: Practical exercises involving image labelling and object bounding boxes.
+**Vehicle Detection – Practice 02**
 
-### 03. Audio Annotation
+Self-directed image annotation practice involving vehicle detection and bounding-box labelling using CVAT. The project includes annotation exports and supporting screenshots.
 
-Planned: Practical exercises involving audio transcription, timestamps, and speaker identification.
+[View Project 02](02-image-annotation/vehicle-detection-practice-02/)
 
-### 04. AI Response Evaluation
+### 03. Audio Annotation – Completed
 
-Planned: Exercises focused on evaluating AI-generated responses for accuracy, relevance, completeness, instruction-following, and safety.
+**Audio Transcription and Annotation – Practice 03**
 
-### 05. Quality Assurance
+Self-directed Label Studio practice involving three audio recordings.
 
-Planned: Exercises covering annotation consistency, error detection, review, and quality checks.
+Exercises included:
+- Basic audio transcription.
+- Verbatim transcription.
+- Timestamp and text-to-region annotation.
 
-### 06. Data Import and Validation
+[View Project 03](03-audio-annotation/audio-transcription-practice-03/)
 
-Planned: Practical work with annotation datasets, file formats, data imports, exports, and validation.
+### 04. AI Response Evaluation – Next Phase
+
+Planned basic exercises covering:
+- Response accuracy and relevance.
+- Completeness and instruction-following.
+- Safety and identification of misleading responses.
+- Comparing and ranking AI-generated responses.
+- Quality assessment and feedback.
 
 ## Tools
 
-Tools I am currently learning and using include:
+- Label Studio Community Edition.
+- CVAT.
+- Python.
+- CSV and JSON.
+- Git and GitHub.
 
-- Label Studio Community Edition
-- Python
-- CSV and JSON
-- Git and GitHub
+## Skills in Development
 
-I will add other tools as I gain practical experience with them.
+- Text annotation and classification.
+- Image annotation and object detection.
+- Audio transcription and annotation.
+- AI-generated response evaluation.
+- Annotation quality assurance.
+- Dataset preparation, import, export, and validation.
 
 ## About This Portfolio
 
-The projects in this repository are self-directed practice exercises created to demonstrate my learning and practical skills. The sample data is fictional and does not contain real customer information.
+The projects in this repository are self-directed learning and practice exercises. They are not presented as paid client work or production-scale annotation experience.
 
-I will continue adding projects, documentation, screenshots, and quality review reports as I progress.
+All customer-support examples are fictional and do not contain real customer information.
 
-**Portfolio status:** In progress.
+I will continue expanding this portfolio as I develop my annotation, evaluation, and quality assurance skills.
+
+**Portfolio Status:** In Progress
+
+**GitHub Repository:** https://github.com/TNS0510/ai-data-annotation-portfolio
