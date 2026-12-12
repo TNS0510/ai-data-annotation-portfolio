@@ -20,3 +20,6 @@ desktop.ini
 *.log
 *.tmp
 *.bak
+# Local-only image datasets and original practice folder
+/02-image-annotation/vehicle-detection-practice-02/images/
+/vehicle-detection-practice-02/
