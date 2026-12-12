@@ -16,6 +16,7 @@ The goal was to learn how to identify objects, create accurate bounding boxes, a
 - **Export format:** COCO 1.0
 - **Annotation date:** December 11, 2026
 - **Task ID:** 2830881
+- **Job status:** Completed
 
 ## Folder Structure
 
@@ -26,13 +27,25 @@ vehicle-detection-practice-02/
 ├── qa-report.md
 ├── data/
 │   └── cvat-coco-export.zip
-└── images/
-    ├── jaclou-dl-car-8607713_1920.jpg
-    ├── pexels-auto-2179220_1920.jpg
-    ├── piro4d-car-1880381_1920.jpg
-    ├── piro4d-car-1890494_1920.jpg
-    └── piro4d-maserati-gran-turismo-1649119_1920.jpg
+└── screenshots/
+    ├── 01-project-overview.png
+    ├── 02-task-overview.png
+    ├── 03-task-preview.png
+    ├── 04-vehicle-annotation.png
+    ├── 05-completed-annotation-job.png
+    └── 06-coco-export-success.png
 ```
+
+## Screenshots and Evidence
+
+The following screenshots document the annotation workflow and successful completion of the exercise.
+
+1. [CVAT Project Overview](screenshots/01-project-overview.png)
+2. [Task Overview](screenshots/02-task-overview.png)
+3. [Task Preview – Five Frames](screenshots/03-task-preview.png)
+4. [Vehicle Bounding-Box Annotation](screenshots/04-vehicle-annotation.png)
+5. [Completed Annotation Job](screenshots/05-completed-annotation-job.png)
+6. [Successful COCO Export](screenshots/06-coco-export-success.png)
 
 ## Annotation Workflow
 
@@ -42,8 +55,9 @@ vehicle-detection-practice-02/
 4. Opened the annotation job.
 5. Drew one bounding box around the car in each image.
 6. Reviewed the annotations.
-7. Exported the annotations in COCO 1.0 format.
-8. Inspected the exported JSON and verified the image, category, and annotation counts.
+7. Saved and completed the annotation job.
+8. Exported the annotations in COCO 1.0 format.
+9. Inspected the exported JSON and verified the image, category, and annotation counts.
 
 ## Tools and Skills Practised
 
@@ -61,10 +75,10 @@ This is a self-directed learning exercise using five images. The dataset contain
 
 I completed the annotations myself. The quality review was a self-check; no independent second annotator or inter-annotator agreement assessment was performed.
 
-The COCO ZIP contains the annotation JSON. The original image files are stored separately in the `images/` directory.
+The COCO ZIP contains the annotation JSON. The original image files are retained separately and are not included in this public GitHub repository.
 
-Image source and licence details should be retained or verified before redistribution.
+The images were sourced from Pixabay. Their licence conditions should be observed when using or redistributing the original files.
 
 ## Project Status
 
-Completed as a learning and portfolio exercise.
+Completed as a self-directed learning and portfolio exercise.
